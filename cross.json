@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "cross_promotion_priority": false,
+  "cache_ttl_hours": 12,
+  "items": [
+    {
+      "id": "depth_wallpapers_app",
+      "app_name": "Depth Live Clock Wallpapers",
+      "subtitle": "Discover beautiful anime wallpapers for your phone.",
+      "icon_url": "https://play.google.com/store/apps/details?id=com.trindos.depthwallpapers.liveclock",
+      "store_url": "https://play.google.com/store/apps/details?id=com.example.animewallpapers",
+      "cta_text": "Install",
+      "priority": 1,
+      "placement": [
+        "favorites_empty",
+        "my_creations_empty",
+        "wallpaper_search_empty",
+        "category_search_empty",
+        "custom_processing_native",
+        "apply_prepare_native",
+        "categories_after_first_native"
+      ],
+      "enabled": true
+    }
+  ]
+}
